@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+/* Scrollbar hide karne ki custom utility */
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* Internet Explorer aur Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
